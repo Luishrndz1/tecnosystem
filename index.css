@@ -1,0 +1,316 @@
+/* ESTILOS ELEGANTES - SIN MODIFICAR EL CÓDIGO ORIGINAL */
+
+/* Reset y base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family:
+    "Segoe UI",
+    "Inter",
+    system-ui,
+    -apple-system,
+    "Roboto",
+    sans-serif;
+  background: linear-gradient(145deg, #f5f7fc 0%, #e9eef4 100%);
+  min-height: 100vh;
+  padding: 2rem 1.5rem;
+  color: #1a2c3e;
+}
+
+/* Contenedor principal con efecto glassmorphism */
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(
+    circle at 10% 20%,
+    rgba(255, 255, 255, 0.4) 0%,
+    rgba(200, 215, 230, 0.2) 90%
+  );
+  pointer-events: none;
+  z-index: -1;
+}
+
+/* Título principal elegante */
+h1 {
+  font-size: 2.5rem;
+  font-weight: 600;
+  letter-spacing: -0.5px;
+  background: linear-gradient(135deg, #1e3c4c 0%, #2a5f6e 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  text-shadow: 2px 2px 12px rgba(0, 0, 0, 0.05);
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 3px solid rgba(42, 95, 110, 0.3);
+  display: inline-block;
+  position: relative;
+}
+
+h1::after {
+  content: "";
+  position: absolute;
+  bottom: -3px;
+  left: 0;
+  width: 60px;
+  height: 3px;
+  background: linear-gradient(90deg, #2a5f6e, #6fa3b0);
+  border-radius: 3px;
+}
+
+/* Enlace "Agregar" - botón moderno */
+.boton-agregar {
+  margin: 1.8rem 0 2rem 0;
+}
+
+a {
+  text-decoration: none;
+  font-weight: 500;
+  background: linear-gradient(105deg, #2a5f6e 0%, #3c7e8f 100%);
+  padding: 0.75rem 2rem;
+  border-radius: 40px;
+  color: white;
+  font-size: 1rem;
+  transition: all 0.25s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  box-shadow: 0 8px 18px rgba(42, 95, 110, 0.25);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(2px);
+  letter-spacing: 0.3px;
+}
+
+a::before {
+  content: "+";
+  font-size: 1.2rem;
+  font-weight: bold;
+  transition: transform 0.2s;
+}
+
+a:hover {
+  background: linear-gradient(105deg, #1e4a58 0%, #2e6b7c 100%);
+  transform: translateY(-3px);
+  box-shadow: 0 14px 26px rgba(42, 95, 110, 0.35);
+}
+
+a:active {
+  transform: translateY(1px);
+}
+
+/* Lista contenedora con tarjeta elegante */
+ul {
+  list-style: none;
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(12px);
+  border-radius: 32px;
+  padding: 1.5rem 1rem;
+  box-shadow:
+    0 20px 35px -12px rgba(0, 0, 0, 0.1),
+    0 1px 2px rgba(0, 0, 0, 0.02),
+    inset 0 1px 0 rgba(255, 255, 255, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* Elementos de la lista (items dinámicos) */
+ul li {
+  background: white;
+  margin: 0.8rem 0;
+  padding: 1.2rem 1.5rem;
+  border-radius: 24px;
+  transition: all 0.2s ease;
+  box-shadow:
+    0 2px 6px rgba(0, 0, 0, 0.02),
+    0 1px 2px rgba(0, 0, 0, 0.03);
+  border: 1px solid #eef2f8;
+}
+
+ul li:hover {
+  transform: translateX(5px);
+  border-color: #cbdde6;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.05);
+  background: #ffffff;
+}
+
+/* Contenedor de campos dentro de cada item */
+.registro {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: baseline;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.campo-nombre {
+  flex: 2;
+  min-width: 140px;
+}
+
+.campo-apellido-paterno {
+  flex: 2;
+  min-width: 130px;
+}
+
+.campo-apellido-materno {
+  flex: 2;
+  min-width: 130px;
+}
+
+.campo-matricula {
+  flex: 1.5;
+  min-width: 110px;
+}
+
+.campo-grupo {
+  flex: 0.8;
+  min-width: 70px;
+}
+
+.campo-acciones {
+  flex: 0.5;
+  min-width: 60px;
+  text-align: right;
+}
+
+.campo-label {
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: #6fa3b0;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.campo-valor {
+  font-size: 1rem;
+  font-weight: 500;
+  color: #1f3e48;
+  word-break: break-word;
+}
+
+/* Enlace de modificar dentro de cada registro */
+.modificar-link {
+  text-decoration: none;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: #3c7e8f;
+  background: #eef2f8;
+  padding: 0.4rem 0.8rem;
+  border-radius: 30px;
+  transition: all 0.2s ease;
+  display: inline-block;
+}
+
+.modificar-link:hover {
+  background: #2a5f6e;
+  color: white;
+  transform: translateY(-1px);
+}
+
+/* Barra de progreso elegante (estado de carga) */
+progress {
+  width: 100%;
+  height: 10px;
+  border-radius: 30px;
+  overflow: hidden;
+  accent-color: #3c7e8f;
+}
+
+progress::-webkit-progress-bar {
+  background-color: #e2e8f0;
+  border-radius: 30px;
+}
+
+progress::-webkit-progress-value {
+  background: linear-gradient(90deg, #2a5f6e, #70b3c2);
+  border-radius: 30px;
+  transition: width 0.3s ease;
+}
+
+/* Estilo para el item de carga */
+li:has(progress) {
+  justify-content: center;
+  text-align: center;
+  background: #f8fafd;
+  color: #5e7e8c;
+  font-style: italic;
+}
+
+li:has(progress) .registro {
+  display: none;
+}
+
+/* Responsive suave */
+@media (max-width: 768px) {
+  body {
+    padding: 1rem;
+  }
+  h1 {
+    font-size: 1.9rem;
+  }
+  ul {
+    padding: 1rem;
+    border-radius: 28px;
+  }
+  ul li {
+    padding: 1rem;
+  }
+  .registro {
+    flex-direction: column;
+    gap: 0.6rem;
+  }
+  .campo {
+    width: 100%;
+  }
+  .campo-acciones {
+    text-align: left;
+    margin-top: 0.5rem;
+  }
+  a {
+    padding: 0.6rem 1.5rem;
+  }
+}
+
+/* Animación sutil al cargar los elementos */
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+ul li {
+  animation: fadeSlideUp 0.3s ease backwards;
+  animation-delay: calc(0.03s * var(--item-index, 0));
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+h1,
+.boton-agregar,
+ul {
+  max-width: 1000px;
+  width: 100%;
+}
